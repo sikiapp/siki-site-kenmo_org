@@ -1,6 +1,6 @@
 {
   "name": "siki-site-kenmo_org",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Siki site plugin for 嫌儲.org (kenmo.org, 00c.org)",
   "private": true,
   "main": "dist/index.js",
@@ -9,11 +9,15 @@
     "type": "site",
     "id": "kenmo_org",
     "apiVersion": 1,
+    "apiLevel": 2,
     "title": "オルグ (kenmo.org, 00c.org)",
     "description": "kenmo.org と 00c.org の板とスレッド、過去ログ倉庫を閲覧し、レスとスレッドを書き込む",
     "domains": [
       "kenmo.org",
       "00c.org"
+    ],
+    "bbsmenu": [
+      "https://kenmo.org/bbsmenu.html"
     ],
     "thread": {
       "slip": true
@@ -33,7 +37,7 @@
     "pack": "npm run build && siki-site pack"
   },
   "devDependencies": {
-    "@romtenma/siki-site-plugin-sdk": "^1.1.0",
+    "@romtenma/siki-site-plugin-sdk": "^1.2.0",
     "@types/node": "^20.19.43",
     "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
